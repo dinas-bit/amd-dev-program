@@ -1,0 +1,33 @@
+# Config with secrets
+config.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Screenshots & temp files
+*.png
+*.jpg
+*.json
+!config.json.example
+
+# Logs
+*.log
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
